@@ -38,6 +38,6 @@ Section 2. The following powers are expressly delegated to Congress:
 
 (p) to define national crimes and prescribe penalties, having due regard for local custom and tradition;
 
-(q) to override a Presidential veto by not less than a 3/4 vote of all the state delegations, each delegation casting one vote; and
+(q) to override a Presidential veto by not less than a 2/3 vote of all the members elected from congressional districts in each state followed by a 3/4 vote of all the members elected at large; and
 
 (r) to promote education and health by setting minimum standards, coordinating state activities relating to foreign assistance, providing training and assistance to the states and providing support for post-secondary educational programs and projects.
