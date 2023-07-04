@@ -1,0 +1,1 @@
+Section 8. The national government of the Federated States of Micronesia recognizes the right of the people to a healthy environment and shall take steps reasonable and necessary to respect, protect, and promote this right.
