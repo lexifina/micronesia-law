@@ -24,7 +24,13 @@ Section 2. The following powers are expressly delegated to Congress:
 
 (l) to govern the area set aside as the national capital;
 
-(m) to regulate the ownership, exploration, and exploitation of natural resources within the marine space of the Federated States of Micronesia beyond 12 miles from island baselines;
+(m) to regulate the ownership, exploration, and exploitation of natural resources within the marine space of the Federated States of Micronesia beyond 12 miles from island baselines; provided that
+
+(i) not less than fifty percent (50%) of all revenue collected from all forms of fishing fees are shared with the State governments;
+
+(ii) seventy percent (70%) of the revenue shared with the State governments pursuant to paragraph (i) shall be shared among the State governments based on population as determined by the most recent census, and thirty percent (30%) of the revenue shared with the State governments pursuant to paragraph (i) shall be shared equally among the State governments; and
+
+(iii) all funds shared pursuant to paragraphs (i) and (ii) shall be paid into the State treasuries;
 
 (n) to establish and regulate a national public service system;
 
