@@ -1,0 +1,17 @@
+{
+ "corpus": "fm/national/acts",
+ "path": "micronesia/national/acts",
+ "acts": 323,
+ "future_branch": "future",
+ "publisher": "FSM Legal Information System (unofficial)",
+ "name": "Micronesia",
+ "code": "FM",
+ "language": "en",
+ "coverage": "323 acts, 330 dated versions from 1997-07-09 to 2026-11-03",
+ "history": "in-force",
+ "history_from": "1997-07-09",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: FSM Legal Information System (unofficial).",
+ "in_force_trailer": "In-force"
+}
